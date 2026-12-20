@@ -56,7 +56,7 @@ Wishlists, then the checkout, with shipping details, promo code, cashback points
 
 ## One shop, two currencies
 
-The site reads the visitor's country once per session and prices the catalogue from it. An Egyptian visitor gets EGP and InstaPay, Paymob or cash on delivery. A visitor anywhere else gets USD and PayPal or a card. Same cart, same page, two visitors.
+Every other screenshot here is the site as an Egyptian visitor sees it. The site reads the visitor's country once per session, and every page prices from that one rule. An Egyptian visitor gets EGP and InstaPay, Paymob or cash on delivery. A visitor anywhere else gets USD and PayPal or a card. Same cart, same page, two visitors.
 
 ![Checkout as a visitor in Egypt](screenshots/35-checkout-egp.jpg)
 
@@ -68,7 +68,7 @@ Checkout as a visitor outside Egypt: the same cart in USD, with PayPal or card.
 
 The cart carries the same rule: the summary is the sum of the line items, in the visitor's currency.
 
-![Cart as a visitor in Egypt](screenshots/36-cart-egp.jpg)
+![Cart as a visitor outside Egypt](screenshots/36-cart-usd.jpg)
 
 The InstaPay page, where the customer transfers and uploads the receipt, and the PayPal handoff.
 

@@ -50,11 +50,9 @@ The cart, with quantity controls, per-item removal and an order summary.
 
 ![Cart](screenshots/13-cart.jpg)
 
-Wishlists, and the checkout with shipping details, promo code, cashback points and the payment choice.
+Wishlists, then the checkout, with shipping details, promo code, cashback points and the payment choice, in both currencies below.
 
 ![Wishlist](screenshots/14-wishlist.jpg)
-
-![Checkout](screenshots/15-checkout.jpg)
 
 ## One shop, two currencies
 

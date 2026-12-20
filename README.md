@@ -1,4 +1,4 @@
-# Lilies Room Bazaar
+# Lili's Room Bazaar
 
 A multi-vendor marketplace for an Egyptian bazaar: a storefront where shoppers browse independent sellers and their products, a cart and checkout with InstaPay and PayPal, and an admin dashboard that runs the catalogue, the orders, the sellers and the promotions.
 
@@ -55,6 +55,18 @@ Wishlists, and the checkout with shipping details, promo code, cashback points a
 ![Wishlist](screenshots/14-wishlist.jpg)
 
 ![Checkout](screenshots/15-checkout.jpg)
+
+## One shop, two currencies
+
+The site reads the visitor's country once per session and prices the catalogue from it. An Egyptian visitor gets EGP and InstaPay, Paymob or cash on delivery. A visitor anywhere else gets USD and PayPal or a card. Same cart, same page, two visitors.
+
+![Checkout as a visitor in Egypt](screenshots/35-checkout-egp.jpg)
+
+Checkout as a visitor in Egypt: prices in EGP, with InstaPay, Paymob and cash on delivery.
+
+![Checkout as a visitor outside Egypt](screenshots/34-checkout-usd.jpg)
+
+Checkout as a visitor outside Egypt: the same cart in USD, with PayPal or card.
 
 The InstaPay page, where the customer transfers and uploads the receipt, and the PayPal handoff.
 
@@ -118,7 +130,7 @@ The homepage slider, the sellers, and seller applications waiting for review:
 
 - **Two logins, three roles.** Customers sign in through `login.php`, sellers and admins through the same form, which returns the role and routes each one to their own side. Each role gets its own PHP session.
 - **Multi-vendor from the ground up.** Products carry a seller, order items carry the seller they came from, and the seller dashboard only ever shows a seller their own rows.
-- **Egyptian payments.** InstaPay transfers with a receipt upload for review, and PayPal with success, failure and cancel callbacks that update the order.
+- **Two currencies, two sets of payment options.** The visitor's country decides the currency and what they can pay with: InstaPay, Paymob and cash on delivery inside Egypt, PayPal or card outside it. InstaPay takes a transfer with a receipt upload for review; PayPal runs with success, failure and cancel callbacks that update the order.
 - **Bilingual data, English interface.** Categories, products and governorates carry Arabic names alongside the English ones.
 - **PDF export.** An order, or the whole order list, exports to PDF from the dashboard.
 

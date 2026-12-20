@@ -66,6 +66,10 @@ Checkout as a visitor in Egypt: prices in EGP, with InstaPay, Paymob and cash on
 
 Checkout as a visitor outside Egypt: the same cart in USD, with PayPal or card.
 
+The cart carries the same rule: the summary is the sum of the line items, in the visitor's currency.
+
+![Cart as a visitor in Egypt](screenshots/36-cart-egp.jpg)
+
 The InstaPay page, where the customer transfers and uploads the receipt, and the PayPal handoff.
 
 ![InstaPay](screenshots/16-instapay.jpg)
